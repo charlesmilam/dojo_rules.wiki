@@ -1,10 +1,5 @@
+# Welcome to the dojo_rules wiki!
+This is an fork of the CodeSchool original Deadly Vipers repo.
+
+### Here is a test badge, based on the Arel project.
 [![Build Status](https://secure.travis-ci.org/rails/arel.svg?branch=master)](http://travis-ci.org/rails/arel)
-Welcome to the dojo_rules wiki! In this wiki we'll provide you with information you can use to create your own dojo!
-
-All members should read the rules
-
-[link](https://github.com/deadlyvipers)
-
-Check out our [preferred rules](rules)! 
-
-https://github.com/deadlyvipers
